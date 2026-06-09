@@ -5,7 +5,7 @@ import { useMobile } from "@/hooks/use-mobile";
 
 const experiences = [
   {
-    title: "AI Trainer",
+    title: "Coding AI Trainer",
     company: "Outlier AI",
     period: "DEC 2024 - Present",
     description: [
@@ -14,7 +14,7 @@ const experiences = [
     ],
   },
   {
-    title: "Web Developer",
+    title: "Software Engineer Intern",
     company: "Zahret Misr Company",
     period: "OCT 2024 - OCT 2024",
     description: [
