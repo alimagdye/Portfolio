@@ -5,21 +5,39 @@ import { useMobile } from "@/hooks/use-mobile";
 
 const experiences = [
   {
-    title: "Coding AI Trainer",
-    company: "Outlier AI",
-    period: "DEC 2024 - Present",
+    title: "Backend Developer",
+    company: "Maza3eat Arab (Saudi Arabia) - Remote, Egypt",
+    period: "APR 2026 - Present",
     description: [
-      "Contributed to the development and improvement of generative AI models by providing coding expertise, crafting complex computer science problems, and training AI systems to understand and generate high- quality code in Java, JavaScript, and C++ and frameworks like Express.js.",
-      "Evaluated, ranked, and provided feedback on AI-generated code, ensuring adherence to strict coding standards, style, and grammar, while collaborating on tasks that required strong problem-solving skills.",
+      "Built the complete backend architecture from scratch for a social media platform using Node.js, Express.js, TypeScript, PostgreSQL, and Prisma, transforming client requirements into scalable APIs and database designs.",
+      "Designed and implemented a Reddit-style nested commenting system using tree-based data modeling with parent-child relationships, supporting recursive replies, cascading deletion of comment subtrees, and optimized hierarchical retrieval for frontend rendering.",
+      "Built a real-time Socket.IO notification system supporting 15+ notification types for user interactions and engagement events.",
+    ],
+  },
+  {
+    title: "Backend AI Engineer Intern",
+    company: "FlyRank AI (USA) - Remote, Egypt",
+    period: "JUL 2026 - Present",
+    description: [
+      "Backend engineering internship focused on developing scalable backend services for AI-powered applications.",
+    ],
+  },
+  {
+    title: "Coding AI Trainer",
+    company: "Outlier AI (USA) - Remote, Egypt",
+    period: "DEC 2024 - JUN 2026",
+    description: [
+      "Contributed to the improvement of generative AI models by solving complex algorithmic problems requiring strong problem-solving skills, including dynamic programming techniques and AVL trees.",
+      "Contributed to writing onboarding documentation and guidelines for new team members, helping them understand project workflows, coding standards, and task requirements.",
     ],
   },
   {
     title: "Software Engineer Intern",
     company: "Zahret Misr Company",
-    period: "OCT 2024 - OCT 2024",
+    period: "OCT 2024 - NOV 2024",
     description: [
-      "Increased product visibility by developing a website to showcase the company's agricultural products, allowing customers to explore Fresh Fruits and Vegetables online, and make orders using an Integrated functional contact form with Web3Forms API.",
-      "Enhanced website performance by 40% by implementing dynamic product cards with lazy loading, interactive modals for product details, and smooth scrolling navigation, leading to a faster and more engaging user experience.",
+      "Increased product visibility by developing a website to showcase the company’s agricultural products, allowing customers to explore fresh fruits and vegetables online, and place orders.",
+      "Enhanced website performance by 40% by implementing dynamic product cards with lazy loading, interactive modals for product details, and smooth scrolling navigation, leading to a better UX.",
     ],
   },
 ];

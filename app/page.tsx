@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Github, Linkedin, Mail, Twitter } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { ProjectCard } from "@/components/project-card";
@@ -73,7 +73,7 @@ export default function Portfolio() {
                   <span className="sr-only">GitHub</span>
                 </Button>
               </Link>
-              
+
               <Link
                 href="https://www.linkedin.com/in/alimagdye"
                 target="_blank"
@@ -103,7 +103,7 @@ export default function Portfolio() {
                   <span className="sr-only">LeetCode</span>
                 </Button>
               </Link>
-              
+
               <Link href="mailto:alimagdye1@gmail.com">
                 <Button
                   variant="ghost"
@@ -165,30 +165,34 @@ export default function Portfolio() {
             <div className="space-y-6">
               <GlassmorphicCard>
                 <p className="text-lg text-zinc-300">
-                  I am a Computer Science student at Ain Shams University and a
-                  passionate Back-End Developer Node.js, TypeScript, Express.js,
-                  MySql, MongoDB, PostgreSql, ORM.
+                  I am a Fresh Computer Science graduate from Ain Shams
+                  University with 2 years of experience in software engineering
+                  and backend development.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
-                  Currently, I work as an AI Trainer at Outlier, leveraging my
-                  programming expertise to train AI models. I am also expanding
-                  my backend skills through hands-on projects, certifications,
-                  and continuous learning.
+                  I have experience building backend systems for international
+                  companies, including developing a production social media
+                  platform for a Saudi Arabia-based company and working remotely
+                  with U.S.-based AI companies.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
-                  One of my key projects is a real-time chat application built
-                  with Node.js, Express.js, and Supabase.
+                  I have hands-on experience with Node.js, Express.js,
+                  PostgreSQL, MySQL, MongoDB, Redis, Prisma ORM, Supabase,
+                  Socket.IO. I have designed and implemented advanced backend
+                  features such as a Reddit-style nested commenting system using
+                  tree-based data modeling, real-time notification systems,
+                  authentication flows, and optimized database structures.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
-                  My projects showcase my ability to enhance workflows and
-                  introduce tailored solutions based on unique business needs.
-                  For instance, I developed a comprehensive database for an
-                  accessible hotel.
+                  One of my key projects is a Ticketmaster-style event ticketing
+                  platform, where I designed a real-time seat reservation system
+                  using Redis locks and Socket.IO to handle concurrent bookings
+                  and prevent race conditions.
                 </p>
                 <p className="text-lg text-zinc-300 mt-4">
-                  I am always open to new opportunities, collaborations, and
-                  internships where I can apply and grow my expertise in backend
-                  development.
+                  I am always open to backend engineering opportunities,
+                  collaborations, and challenging projects where I can continue
+                  growing and delivering impactful software solutions.
                 </p>
 
                 <div className="grid grid-cols-2 gap-4 mt-8">
@@ -202,7 +206,7 @@ export default function Portfolio() {
                   </div>
                   <div className="space-y-1">
                     <div className="text-sm text-zinc-500">Location</div>
-                    <div className="font-medium">New Cairo, Cairo, Egypt</div>
+                    <div className="font-medium">Settlement, Cairo, Egypt</div>
                   </div>
                   <div className="space-y-1">
                     <div className="text-sm text-zinc-500">Availability</div>
@@ -242,6 +246,7 @@ export default function Portfolio() {
             <SkillBadge name="Node.js" level={100} />
             <SkillBadge name="TypeScript" level={100} />
             <SkillBadge name="Express.js" level={100} />
+            <SkillBadge name="Nest.js" level={100} />
             <SkillBadge name="PostgreSQL" level={100} />
             <SkillBadge name="MySql" level={100} />
             <SkillBadge name="MongoDB" level={100} />
@@ -255,6 +260,9 @@ export default function Portfolio() {
             <SkillBadge name="C++" level={100} />
             <SkillBadge name="DSA" level={100} />
             <SkillBadge name="Git" level={100} />
+            <SkillBadge name="Redis" level={100} />
+            <SkillBadge name="React.js" level={100} />
+            <SkillBadge name="Linux CLI" level={100} />
           </div>
         </div>
       </section>
@@ -377,9 +385,7 @@ export default function Portfolio() {
                   </div>
                   <div>
                     <div className="text-sm text-zinc-500">LinkedIn</div>
-                    <div className="font-medium">
-                      linkedin.com/in/alimagdye
-                    </div>
+                    <div className="font-medium">linkedin.com/in/alimagdye</div>
                   </div>
                 </div>
                 <div className="flex items-center gap-4">
